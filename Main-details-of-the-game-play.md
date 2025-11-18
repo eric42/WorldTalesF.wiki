@@ -74,3 +74,12 @@ become the enemy turn.
 about the moment the player is following;
 > *  Unlock side stories to know more about the universe of the game and unlock more ways to 
 increase and upgrade your army or change the flow of the story being told.
+
+
+
+***
+### Similar games:
+
+***
+ Fire Emblem’s series, Bomberman Wars, Advance War, Xcom, Xadrez, Mario Rabbids Kingdom 
+Battle, Final Fantasy Tatics, Skycraper, Disgaea’s series, Alchemist
