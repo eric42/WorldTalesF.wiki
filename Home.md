@@ -5,8 +5,17 @@
 ***
 
 ###  Author:
+
+***
+
  Eric Xavier
 
+
+***
+
 ###  Gameplay Style:
+
+***
+
  Simulation, RPG e Strategy
 
